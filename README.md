@@ -7,6 +7,14 @@ This project explores a synthetic dataset of 500 banking customers using Python.
 
 The main objective is to analyze customer profiles, identify customer segments and extract business insights through exploratory data analysis and data visualization.
 
+
+## Project Dashboard
+
+The following dashboard summarizes the main findings of the customer analysis.
+
+![Customer Analytics Dashboard](customer-analytics-dashboard.png)
+
+
 ## Objectives
 
 - Analyze customer demographics and financial characteristics.
